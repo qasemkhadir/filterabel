@@ -1,0 +1,128 @@
+
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --heading-color:#383848;
+    --text-color:#9a9a9a;
+    --bg-color:#f4f2ed;
+}
+p{
+    color: var(--text-color);
+    
+    
+}
+h1,h2,h3{
+    color: var(--heading-color);
+}
+button{
+    padding: 5px 10px;
+    border-radius: 13px;
+    border: none;
+    background-color: var(--heading-color);
+    color: var(--bg-color);
+    cursor: pointer;
+    margin: 0 5px;
+}
+img{
+    width: 4rem;
+    height: 4rem;
+    border-radius: 2rem;
+    object-fit: cover;
+
+}
+body{
+    background-color: var(--bg-color);
+    min-height: 100vh;
+}
+main{
+    width: 100%;
+    position: relative;
+    
+}
+main #saerch{
+    outline: none;
+    padding: 5px;
+    border: solid red 1px;
+    position: absolute;
+    top: 40px;
+    left: 15px;
+    width: 250px;
+}
+main header{
+    width: 70%;
+    margin:auto;
+    text-align: center;
+}
+main header h1{
+    margin-bottom: 0.5rem;
+    text-transform: capitalize;
+}
+main header .buttons{
+    margin: 1rem 0rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+section .row{
+    width: 70%;
+    margin: auto;
+    margin-top: 1rem;
+    display: grid;
+    grid-template-columns: 1fr  1fr;
+    gap: 0.1rem;
+}
+section .row .culomn1{
+    
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+section .row .culomn2{
+    
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1rem;
+}
+
+.food{
+    position: relative;
+    min-height: 6rem;
+    margin-left: 3rem;
+    width: 80%;
+    
+}
+.food h2{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: var(--text-color) dashed 1px;
+    margin-bottom: 5px;
+    text-transform: capitalize;
+}
+.food img{
+    position: absolute;
+    top: -0.5rem;
+    left: -4.2rem;
+}
+
+@media screen and (max-width:1000px){
+    
+    section .row{
+        margin: auto;
+        margin-top: 1rem;
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 1rem;
+        width: 70%;
+    }   
+    main #saerch{
+        width: 150px;
+        overflow-x: scroll;
+
+    }
+}
